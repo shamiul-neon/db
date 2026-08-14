@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tour — Expensio</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="mark">Ex</span>Expensio</a>
+    <div class="nav-links"><a href="dashboard.html">Dashboard</a><a href="business.html">Business</a></div>
+    <div class="nav-cta" id="navUserSlot"></div>
+  </div>
+</nav>
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="main">
+    <div class="main-head">
+      <div>
+        <div class="eyebrow" id="tourStatus">Tour</div>
+        <h2 id="tourName">Loading…</h2>
+        <p id="tourMeta"></p>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;" id="actionButtons">
+        <button class="btn btn-primary" id="openAddExpense">+ Add expense</button>
+      </div>
+    </div>
+
+    <div class="code-card">
+      <div>
+        <div class="eyebrow" style="margin-bottom:6px;">Invite code — share with friends</div>
+        <div class="value mono" id="joinCodeText">------</div>
+      </div>
+      <button class="btn btn-outline btn-sm" id="copyCodeBtn">Copy code</button>
+    </div>
+
+    <div class="stat-row" style="grid-template-columns:repeat(3,1fr);">
+      <div class="stat-card"><div class="label">Total spent</div><div class="value mono" id="statTotal">৳0.00</div></div>
+      <div class="stat-card"><div class="label">Members</div><div class="value mono" id="statMembers">0</div></div>
+      <div class="stat-card"><div class="label">Avg / member</div><div class="value mono" id="statAvg">৳0.00</div></div>
+    </div>
+
+    <section style="padding:0 0 36px;">
+      <div class="main-head" style="margin-bottom:14px;">
+        <h3>Members</h3>
+      </div>
+      <div id="memberList"></div>
+      <div id="addMemberBox" style="display:none; margin-top:12px;">
+        <div class="field-row">
+          <input type="email" id="newMemberEmail" placeholder="friend@example.com" />
+          <button class="btn btn-outline" id="addMemberBtn">Add member</button>
+        </div>
+        <div class="form-error" id="memberErr" style="margin-top:10px;"></div>
+      </div>
+    </section>
+
+    <section style="padding:0;">
+      <h3>Expenses</h3>
+      <table>
+        <thead><tr><th>Title</th><th>Paid by</th><th>Amount</th><th>Date</th></tr></thead>
+        <tbody id="expenseBody"></tbody>
+      </table>
+    </section>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="expenseModal">
+  <div class="modal">
+    <div class="modal-head"><h3>Add an expense</h3><button class="modal-close" id="closeExpenseModal">×</button></div>
+    <div class="form-error" id="expenseErr"></div>
+    <form id="expenseForm">
+      <div class="field"><label>Title / reason</label><input type="text" id="exp_title" required placeholder="Dinner Bill" /></div>
+      <div class="field"><label>Amount (৳)</label><input type="number" id="exp_amount" required min="1" step="0.01" placeholder="1500.00" /></div>
+      <p style="font-size:.85rem;">This will be split equally across all current tour members and added to each member's due automatically.</p>
+      <button type="submit" class="btn btn-primary btn-block">Add &amp; split expense</button>
+    </form>
+  </div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/tour.js"></script>
+</body>
+</html>

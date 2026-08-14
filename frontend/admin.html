@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin — Expensio</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="mark">Ex</span>Expensio</a>
+    <div class="nav-links"><a href="dashboard.html">Dashboard</a><a href="admin.html" class="active">Admin</a></div>
+    <div class="nav-cta" id="navUserSlot"></div>
+  </div>
+</nav>
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="main">
+    <div class="main-head">
+      <div>
+        <div class="eyebrow">Admin panel</div>
+        <h2>System overview</h2>
+        <p>Manage users, roles, and monitor the audit trail.</p>
+      </div>
+    </div>
+
+    <div id="adminGate" class="empty-state" style="display:none;">
+      <div class="icon">🔒</div>
+      <h3>Admins only</h3>
+      <p>Log in with an admin account to view this page.</p>
+    </div>
+
+    <div id="adminContent" style="display:none;">
+      <div class="stat-row">
+        <div class="stat-card"><div class="label">Total users</div><div class="value mono" id="statUsers">0</div></div>
+        <div class="stat-card"><div class="label">Total tours</div><div class="value mono" id="statTours">0</div></div>
+        <div class="stat-card"><div class="label">Total businesses</div><div class="value mono" id="statBiz">0</div></div>
+        <div class="stat-card"><div class="label">Total expenditure</div><div class="value mono" id="statExp">৳0</div></div>
+      </div>
+
+      <section style="padding:0 0 36px;">
+        <h3>Business upgrade requests</h3>
+        <table>
+          <thead><tr><th>User</th><th>Email</th><th>Plan</th><th>Requested</th><th>Action</th></tr></thead>
+          <tbody id="upgradeBody"></tbody>
+        </table>
+      </section>
+
+      <section style="padding:0 0 36px;">
+        <h3>Users</h3>
+        <table>
+          <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody id="usersBody"></tbody>
+        </table>
+      </section>
+
+      <section style="padding:0;">
+        <h3>Audit trail</h3>
+        <table>
+          <thead><tr><th>Table</th><th>Record</th><th>Action</th><th>Old → New</th><th>When</th></tr></thead>
+          <tbody id="auditBody"></tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

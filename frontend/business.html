@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Business — Expensio</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="mark">Ex</span>Expensio</a>
+    <div class="nav-links"><a href="dashboard.html">Dashboard</a><a href="business.html" class="active">Business</a></div>
+    <div class="nav-cta" id="navUserSlot"></div>
+  </div>
+</nav>
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="main">
+    <div class="main-head">
+      <div>
+        <div class="eyebrow">Premium feature</div>
+        <h2>Your businesses</h2>
+        <p>Track investment, profit, and partners for every venture you run.</p>
+      </div>
+      <button class="btn btn-primary" id="openCreateBiz">+ Launch a business</button>
+    </div>
+
+    <div id="bizGrid" class="grid-3"></div>
+
+    <section id="bizDetail" style="display:none; padding-top:10px;">
+      <hr style="border:none; border-top:1px dashed var(--line); margin:30px 0;" />
+      <div class="main-head">
+        <div>
+          <div class="eyebrow" id="bizEyebrow">Business</div>
+          <h2 id="bizName"></h2>
+        </div>
+        <button class="btn btn-ghost" id="openAddTxn">+ Log transaction</button>
+      </div>
+      <div class="stat-row" style="grid-template-columns:repeat(4,1fr);">
+        <div class="stat-card"><div class="label">Investment</div><div class="value mono receivable" id="bizInvestment">৳0</div></div>
+        <div class="stat-card"><div class="label">Profit</div><div class="value mono receivable" id="bizProfit">৳0</div></div>
+        <div class="stat-card"><div class="label">Expense</div><div class="value mono owed" id="bizExpense">৳0</div></div>
+        <div class="stat-card"><div class="label">Members</div><div class="value mono" id="bizMembers">0</div></div>
+      </div>
+      <table>
+        <thead><tr><th>Type</th><th>Amount</th><th>Note</th><th>By</th><th>Date</th></tr></thead>
+        <tbody id="txnBody"></tbody>
+      </table>
+    </section>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="bizModal">
+  <div class="modal">
+    <div class="modal-head"><h3>Launch a business</h3><button class="modal-close" id="closeBizModal">×</button></div>
+    <div class="form-error" id="bizErr"></div>
+    <form id="bizForm">
+      <div class="field"><label>Business name</label><input type="text" id="biz_name" required placeholder="CampusEats" /></div>
+      <div class="field"><label>Description</label><textarea id="biz_desc" rows="3" placeholder="What does this business do?"></textarea></div>
+      <button type="submit" class="btn btn-primary btn-block">Launch business</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="txnModal">
+  <div class="modal">
+    <div class="modal-head"><h3>Log a transaction</h3><button class="modal-close" id="closeTxnModal">×</button></div>
+    <div class="form-error" id="txnErr"></div>
+    <form id="txnForm">
+      <div class="field"><label>Type</label>
+        <select id="txn_type"><option value="investment">Investment</option><option value="profit">Profit</option><option value="expense">Expense</option></select>
+      </div>
+      <div class="field"><label>Amount (৳)</label><input type="number" id="txn_amount" required min="1" step="0.01" /></div>
+      <div class="field"><label>Note</label><input type="text" id="txn_note" placeholder="Optional note" /></div>
+      <button type="submit" class="btn btn-primary btn-block">Save transaction</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="pricingModal">
+  <div class="modal" style="max-width:640px;">
+    <div class="modal-head"><h3>Upgrade to Premium Business</h3><button class="modal-close" id="closePricingModal">×</button></div>
+    <p>Launching a business is a Premium Business feature. Pick a plan below and request an upgrade — an admin will approve it shortly.</p>
+    <div class="grid-2" style="margin-top:18px;">
+      <div class="card pricing-card">
+        <h3>Monthly</h3>
+        <div class="price">৳499 <span>/ month</span></div>
+        <ul>
+          <li>Launch unlimited businesses</li>
+          <li>Investment &amp; profit tracking</li>
+          <li>Partner &amp; investor roles</li>
+          <li>Cancel any time</li>
+        </ul>
+        <button class="btn btn-outline btn-block" onclick="requestUpgrade('monthly')">Request monthly plan</button>
+      </div>
+      <div class="card pricing-card highlight">
+        <span class="receipt-tag" style="position:absolute; top:-14px; right:16px;">Save ~17%</span>
+        <h3>Yearly</h3>
+        <div class="price">৳4,999 <span>/ year</span></div>
+        <ul>
+          <li>Everything in Monthly</li>
+          <li>2 months free vs. monthly</li>
+          <li>Priority support</li>
+        </ul>
+        <button class="btn btn-primary btn-block" onclick="requestUpgrade('yearly')">Request yearly plan</button>
+      </div>
+    </div>
+    <div class="form-error" id="pricingErr" style="margin-top:16px;"></div>
+  </div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/business.js"></script>
+</body>
+</html>

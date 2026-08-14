@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Expensio — Split tour expenses without the group-chat math</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="mark">Ex</span>Expensio</a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="features.html">Features</a>
+      <a href="index.html#business">Business</a>
+      <a href="team.html">Team</a>
+    </div>
+    <div class="nav-cta" id="navUserSlot"></div>
+    <button class="nav-toggle" aria-label="menu">☰</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow">Built for CSE312 — Database Management System Lab</div>
+      <h1>Split the bill.<br>Not the friendship.</h1>
+      <p class="lede">Expensio turns every tour into a running receipt: log a bill in seconds, and it's divided across the group automatically — with a paper trail everyone can trust.</p>
+      <div class="hero-actions">
+        <a href="register.html" class="btn btn-primary">Start a tour, free</a>
+        <a href="features.html" class="btn btn-ghost">See how it works</a>
+      </div>
+      <div class="trust-row">
+        <div><strong>3NF</strong>Normalized schema</div>
+        <div><strong>Auto</strong>Due-splitting engine</div>
+        <div><strong>Live</strong>Approval workflow</div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="receipt">
+        <span class="receipt-tag">Auto-split ✓</span>
+        <div class="receipt-head">
+          <div class="name">Sajek Valley Trip</div>
+          <div class="sub">5 travellers · 4 days</div>
+        </div>
+        <div class="receipt-line"><span>Transport Cost</span><span class="mono">৳4,200.00</span></div>
+        <div class="receipt-line"><span>Cottage Booking</span><span class="mono">৳6,000.00</span></div>
+        <div class="receipt-line"><span>Dinner Bill</span><span class="mono">৳1,850.00</span></div>
+        <div class="receipt-line"><span>Guide Fee</span><span class="mono">৳900.00</span></div>
+        <div class="receipt-total"><span>Your share</span><span class="amt mono">৳2,590.00</span></div>
+        <div class="receipt-line who"><span>owed to Ashik</span><span class="mono">pending</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="how">
+  <div class="container">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center">How it works</div>
+      <h2>From "who paid for what" to settled — in three steps.</h2>
+    </div>
+    <div class="step-row">
+      <div class="step">
+        <h3>Create a tour event</h3>
+        <p>Name the destination, set the dates, and invite your group. Everyone who joins becomes a member of the ledger.</p>
+      </div>
+      <div class="step">
+        <h3>Log every bill</h3>
+        <p>Transport, dinner, tea — whoever pays, uploads the amount and reason. Expensio splits it across the group instantly.</p>
+      </div>
+      <div class="step">
+        <h3>Settle with approval</h3>
+        <p>Members mark a due as paid; the receiver approves before it's closed, so the balance is never wrong.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center">Why groups switch</div>
+      <h2>Everything a tour's finances actually need</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon">🧾</div>
+        <h3>Automatic due-splitting</h3>
+        <p>Add an expense once — Expensio calculates every member's share and updates individual dues instantly.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✅</div>
+        <h3>Two-step settlement</h3>
+        <p>A due only closes after the person who was paid approves it, so no one can mark it "zero" by mistake.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Live dashboard</h3>
+        <p>See what you owe, what you're owed, and every active tour at a glance — no spreadsheet required.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔔</div>
+        <h3>Settlement requests</h3>
+        <p>Ask a payer to confirm they've received money, and get notified the moment it's approved.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏦</div>
+        <h3>Mobile banking ready</h3>
+        <p>Every profile stores a bKash / Rocket / Nagad number, so settling up outside the app is one tap away.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🛡️</div>
+        <h3>Audit trail built in</h3>
+        <p>Every balance change is logged automatically — full transparency for the whole group, always.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="business">
+  <div class="container">
+    <div class="how-strip">
+      <div class="grid-2" style="align-items:center; gap:50px;">
+        <div>
+          <div class="eyebrow" style="color:#CFE3D8"><span style="color:#CFE3D8">Premium</span></div>
+          <h2>Run a student business on the side? Track that too.</h2>
+          <p>Launch a Business inside Expensio and track investment, profit, and every partner's stake — with the same trustworthy ledger that runs your tours.</p>
+          <a href="register.html" class="btn" style="background:var(--mustard); color:var(--ink);">Explore Business plans</a>
+        </div>
+        <div class="step-row" style="flex-direction:column; gap:24px;">
+          <div class="step"><h3>Investor tracking</h3><p>Know exactly who put in what, and how profit should be split.</p></div>
+          <div class="step"><h3>Transaction ledger</h3><p>Every investment, profit, and expense timestamped and attributed.</p></div>
+          <div class="step"><h3>Business dashboard</h3><p>One view of total investment, profit, and active partners.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container cta-band">
+    <h2>Your next trip deserves a ledger, not a group-chat argument.</h2>
+    <p style="max-width:480px; margin:0 auto 24px;">Create your account and start your first tour event in under two minutes.</p>
+    <a href="register.html" class="btn btn-primary">Create free account</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="mark">Ex</span>Expensio</a>
+        <p style="margin-top:14px; max-width:260px;">A tour and business expense manager, built for friend groups who travel — and build — together.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="features.html">Features</a></li><li><a href="index.html#business">Business</a></li><li><a href="register.html">Get started</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="team.html">Meet the developers</a></li><li><a href="admin.html">Admin</a></li></ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul><li><a href="login.html">Log in</a></li><li><a href="register.html">Sign up</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Expensio. All rights reserved.</span>
+      <span>Copyright <a href="https://asikafridi.vercel.app/" target="_blank" rel="noopener">Asikur Rahman</a> &amp; <a href="https://stratifyxglobal.com/" target="_blank" rel="noopener">StratifyX</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script>initNavUser();</script>
+</body>
+</html>

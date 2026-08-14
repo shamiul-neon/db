@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard — Expensio</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="mark">Ex</span>Expensio</a>
+    <div class="nav-links">
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="business.html">Business</a>
+      <a href="features.html">Features</a>
+    </div>
+    <div class="nav-cta" id="navUserSlot"></div>
+  </div>
+</nav>
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <main class="main">
+    <div class="main-head">
+      <div>
+        <div class="eyebrow">Overview</div>
+        <h2 id="welcomeMsg">Welcome back</h2>
+        <p>Here's where every tour and due stands right now.</p>
+      </div>
+      <div style="display:flex; gap:10px;">
+        <button class="btn btn-ghost" id="openJoinCode">Join with code</button>
+        <button class="btn btn-primary" id="openCreateTour">+ Create tour event</button>
+      </div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-card"><div class="label">You owe</div><div class="value owed mono" id="statOwed">৳0.00</div></div>
+      <div class="stat-card"><div class="label">Owed to you</div><div class="value receivable mono" id="statReceivable">৳0.00</div></div>
+      <div class="stat-card"><div class="label">Active tours</div><div class="value mono" id="statTours">0</div></div>
+      <div class="stat-card"><div class="label">Business investment</div><div class="value mono" id="statInvestment">৳0.00</div></div>
+    </div>
+
+    <section style="padding:0 0 36px;">
+      <div class="main-head" style="margin-bottom:16px;">
+        <h3>Your tour events</h3>
+      </div>
+      <div id="toursGrid" class="grid-3"></div>
+    </section>
+
+    <section style="padding:0;">
+      <div class="main-head" style="margin-bottom:16px;">
+        <h3>Dues &amp; settlements</h3>
+      </div>
+      <table>
+        <thead><tr><th>Expense</th><th>Between</th><th>Amount</th><th>Send via</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody id="duesBody"></tbody>
+      </table>
+    </section>
+  </main>
+</div>
+
+<!-- Create Tour Modal -->
+<div class="modal-backdrop" id="tourModal">
+  <div class="modal">
+    <div class="modal-head"><h3>Create a tour event</h3><button class="modal-close" id="closeTourModal">×</button></div>
+    <div class="form-error" id="tourErr"></div>
+    <form id="tourForm">
+      <div class="field"><label>Tour name</label><input type="text" id="tour_name" required placeholder="Sajek Valley Trip" /></div>
+      <div class="field"><label>Destination</label><input type="text" id="destination" required placeholder="Sajek, Rangamati" /></div>
+      <div class="field-row">
+        <div class="field"><label>Start date</label><input type="date" id="start_date" required /></div>
+        <div class="field"><label>End date</label><input type="date" id="end_date" required /></div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Create tour</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="joinCodeModal">
+  <div class="modal">
+    <div class="modal-head"><h3>Join a tour</h3><button class="modal-close" id="closeJoinCodeModal">×</button></div>
+    <div class="form-error" id="joinCodeErr"></div>
+    <form id="joinCodeForm">
+      <div class="field">
+        <label for="join_code_input">Invite code</label>
+        <input type="text" id="join_code_input" required maxlength="8" placeholder="e.g. 7K2P9X" style="text-transform:uppercase;" />
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Join tour</button>
+    </form>
+  </div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

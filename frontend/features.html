@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Features — Expensio</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="mark">Ex</span>Expensio</a>
+    <div class="nav-links"><a href="index.html">Home</a><a href="features.html" class="active">Features</a><a href="team.html">Team</a></div>
+    <div class="nav-cta" id="navUserSlot"></div>
+  </div>
+</nav>
+
+<header class="hero" style="padding-bottom:10px;">
+  <div class="container">
+    <div class="section-head center" style="max-width:700px; margin:0 auto;">
+      <div class="eyebrow" style="justify-content:center">Everything Expensio does</div>
+      <h1 style="font-size:clamp(2rem,4vw,3rem);">One ledger for every trip and every venture.</h1>
+      <p class="lede" style="margin:0 auto;">From splitting a dinner bill to running a full business dashboard — here's the complete feature set.</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="grid-3">
+      <div class="card"><div class="icon">🧭</div><h3>Tour events</h3><p>Create a tour, invite your group, and manage the whole trip from one dashboard.</p></div>
+      <div class="card"><div class="icon">🧾</div><h3>Expense logging</h3><p>Upload any bill with an amount and a reason — Transport, Dinner, Tea, anything.</p></div>
+      <div class="card"><div class="icon">➗</div><h3>Automatic splitting</h3><p>A stored procedure divides every new expense across the group and updates dues instantly.</p></div>
+      <div class="card"><div class="icon">✅</div><h3>Two-step approval</h3><p>A due only closes when the person who was paid confirms it — wrapped in a database transaction.</p></div>
+      <div class="card"><div class="icon">🔔</div><h3>Notifications</h3><p>Get notified the moment someone requests approval or your due is settled.</p></div>
+      <div class="card"><div class="icon">🏦</div><h3>Mobile banking profiles</h3><p>Store your bKash, Rocket, or Nagad number so settling outside the app is effortless.</p></div>
+      <div class="card"><div class="icon">🏢</div><h3>Business management</h3><p>Launch a business, add partners and investors, and track every transaction (Premium).</p></div>
+      <div class="card"><div class="icon">📈</div><h3>Live dashboards</h3><p>Views built directly into MySQL power real-time totals with zero client-side guesswork.</p></div>
+      <div class="card"><div class="icon">🛡️</div><h3>Roles &amp; permissions</h3><p>Admin, Standard, and Premium Business roles enforce exactly what each user can do.</p></div>
+      <div class="card"><div class="icon">📜</div><h3>Audit trail</h3><p>Every balance-affecting change is logged automatically by a database trigger.</p></div>
+      <div class="card"><div class="icon">📱</div><h3>Responsive by design</h3><p>Full functionality on desktop, tablet, and phone — plan your trip from anywhere.</p></div>
+      <div class="card"><div class="icon">🔐</div><h3>Secure by default</h3><p>Passwords are hashed, sessions are token-based, and every route checks permissions server-side.</p></div>
+      <div class="card"><div class="icon">🔗</div><h3>Invite codes</h3><p>Every tour gets a unique code — share it and friends join in one tap, no manual invites needed.</p></div>
+      <div class="card"><div class="icon">🧑‍🤝‍🧑</div><h3>Member management</h3><p>Tour creators can add a friend by email or remove someone, and close out a tour when it's done.</p></div>
+      <div class="card"><div class="icon">👤</div><h3>Account settings</h3><p>Update your name, phone, mobile banking number, or password any time from your account settings.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center">Business plan</div>
+      <h2>Upgrade when you're ready to run more than a trip</h2>
+    </div>
+    <div class="grid-3" style="max-width:1000px; margin:0 auto;">
+      <div class="card pricing-card">
+        <h3>Standard</h3>
+        <div class="price">Free</div>
+        <p>For any friend group that just wants to split tour expenses fairly.</p>
+        <ul>
+          <li>Unlimited tour events</li>
+          <li>Shareable invite codes</li>
+          <li>Automatic expense splitting</li>
+          <li>Dues, approvals &amp; notifications</li>
+          <li>Member add/remove (as tour creator)</li>
+        </ul>
+        <a href="register.html" class="btn btn-outline btn-block">Get started</a>
+      </div>
+      <div class="card pricing-card highlight">
+        <span class="receipt-tag" style="position:absolute; top:-14px; right:16px;">Popular</span>
+        <h3>Business Starter</h3>
+        <div class="price">Paid <span>/ business</span></div>
+        <p>For one student venture that needs a real ledger.</p>
+        <ul>
+          <li>Everything in Standard</li>
+          <li>Launch 1 business</li>
+          <li>Investment &amp; profit tracking</li>
+          <li>Partner &amp; investor roles</li>
+          <li>Transaction history</li>
+        </ul>
+        <a href="register.html" class="btn btn-primary btn-block">Upgrade after signup</a>
+      </div>
+      <div class="card pricing-card">
+        <h3>Business Growth</h3>
+        <div class="price">Paid <span>/ month</span></div>
+        <p>For managing several ventures or a bigger partner group.</p>
+        <ul>
+          <li>Everything in Business Starter</li>
+          <li>Unlimited businesses</li>
+          <li>Unlimited partners &amp; investors</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="register.html" class="btn btn-outline btn-block">Contact admin to upgrade</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Expensio. All rights reserved.</span>
+      <span>Copyright <a href="https://asikafridi.vercel.app/" target="_blank" rel="noopener">Asikur Rahman</a> &amp; <a href="https://stratifyxglobal.com/" target="_blank" rel="noopener">StratifyX</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script>initNavUser();</script>
+</body>
+</html>
