@@ -33,15 +33,6 @@ mysql -u root -p < 02_logic.sql
 mysql -u root -p < 03_sample_data.sql
 ```
 
-**Already have `expensio_db` from an earlier version of this project?**
-Your `tour_events` table won't have the new `join_code` column yet, and you
-won't have the `upgrade_requests` table. Run both migrations once before
-restarting the backend:
-```bash
-mysql -u root -p < 05_migration_join_code.sql
-mysql -u root -p < 06_migration_v3.sql
-```
-
 (Optional) Run `04_demo_queries.sql` to see example queries you can screenshot
 for your project report.
 
